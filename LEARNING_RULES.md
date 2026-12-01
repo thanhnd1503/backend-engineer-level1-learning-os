@@ -178,7 +178,7 @@ Never commit:
 
 Use synthetic data and sanitized examples. Keep secrets in local environment files excluded by `.gitignore`.
 
-## 16. Topic format (adopted 2026-11-20)
+## 16. Topic format (adopted 2026-11-20, replaced by section 18 on 2026-12-01)
 
 The learner asked for less hand-typed code and more focus on understanding, business context, and choosing the right solution. Each topic now uses four parts in about 45–60 minutes:
 
@@ -198,3 +198,16 @@ The learner reported that follow-up questions about exact wording, terminology, 
 - Check questions target what an engineer must do (predict behavior, find the defect, choose and justify), not definitions or which exact line triggers a compiler note.
 - Recall checks are judged on the essence (problem solved, when to use, main risk), not on complete phrasing.
 - Assessment rules do not change: Pass still needs evidence of correct, independent use.
+
+## 18. Topic format v2 (adopted 2026-12-01, replaces section 16)
+
+At the 2026-12-01 weekly review the learner found the pace slow and the separate predict files time-consuming, and asked for simpler explanations and hands-on coding. Each topic now has three steps:
+
+1. **Short, plain explanation**: everyday language, one banking example, few tables. Topics that matter less at Level I get a brief overview and one short exercise.
+2. **Coding task**: a business problem the learner implements by hand. Tasks are designed so that a misunderstanding makes the code behave wrongly (the traps that predictions used to expose, such as `null` vs `0`, `==` on Strings, or `close()` order, go into the task or its check program).
+3. **Review**: the agent reviews the learner's code and states defects and fixes. A follow-up question is asked only when the code shows a misunderstanding (section 17).
+
+- Separate predict files and step-by-step check questions after each small idea are dropped.
+- Flawed-code review stays, kept short (a few lines in chat), because reviewing AI-generated code is part of the target role.
+- Depth follows importance: Collections, Exceptions, SQL, transactions, Spring REST, and testing get full depth; secondary topics get an overview.
+- Gates are timed coding tasks with an agent-provided check program. Assessment rules do not change.
