@@ -188,3 +188,13 @@ The learner asked for less hand-typed code and more focus on understanding, busi
 4. **Choose a solution** (~20%): business scenarios; the learner chooses and justifies.
 
 Hand-written code remains required where the competency is the code itself: fixing reviewed defects, Week 2 DSA problems, and timed exercises. Predict-then-run is kept because predictions expose misunderstandings (e.g. `null` vs `false`). One step per message still applies, but steps are larger and must teach something. Assessment rules do not change.
+
+## 17. Questions check understanding, not wording (adopted 2026-12-01)
+
+The learner reported that follow-up questions about exact wording, terminology, or tool messages cost time without adding capability. The goal is to understand the essence and not make the mistake in code.
+
+- When the learner's answer states the correct practical rule or makes the correct choice, accept it. Fix minor imprecision in one line of feedback; do not turn it into a new question.
+- Ask a follow-up only when the answer shows the learner would write wrong code, choose the wrong solution, or misjudge a business consequence.
+- Check questions target what an engineer must do (predict behavior, find the defect, choose and justify), not definitions or which exact line triggers a compiler note.
+- Recall checks are judged on the essence (problem solved, when to use, main risk), not on complete phrasing.
+- Assessment rules do not change: Pass still needs evidence of correct, independent use.
