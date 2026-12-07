@@ -211,3 +211,11 @@ At the 2026-12-01 weekly review the learner found the pace slow and the separate
 - Flawed-code review stays, kept short (a few lines in chat), because reviewing AI-generated code is part of the target role.
 - Depth follows importance: Collections, Exceptions, SQL, transactions, Spring REST, and testing get full depth; secondary topics get an overview.
 - Gates are timed coding tasks with an agent-provided check program. Assessment rules do not change.
+
+## 19. Smaller hand-coding plus AI-code review (adopted 2026-12-07, extends section 18)
+
+On 2026-12-07 the learner asked whether hand-coding is still needed when AI can write the code, and said the real need is understanding how things work and deciding how to handle cases. Agreed adjustment:
+
+- Hand-coding stays, but tasks are smaller (about 15–25 minutes, core logic only). Reason: a learner who cannot write the code cannot reliably spot when AI-written code is wrong (Week 2 evidence: missed final empty-stack check, wrong-ID trap, O(1)/FIFO confusion only surfaced while writing), Level I interviews commonly include coding without AI, and "write readable Java code" is Critical in TARGET_ROLE_REQUIREMENTS.md.
+- Each task adds an **AI-code review** part after the learner's own code passes: the agent provides a version labeled "AI-generated" with real defects (edge cases, boundaries, security, complexity). The learner decides accept or reject, names each defect with a concrete failing input, and states the fix and the reason.
+- Edge cases before coding and complexity with reasons stay unchanged (Week 2 gate criteria). Assessment rules do not change.
