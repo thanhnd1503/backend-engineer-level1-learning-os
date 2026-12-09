@@ -88,13 +88,23 @@
 - Week 1 gate: Pass on 2026-12-01 (timed coding task, 38 of 75 min, 14/14 checks).
 - Plan change: Week 2 (DSA) starts 2026-12-02.
 
+### Week 2 — 2026-12-02 to 2026-12-09 (no learner self-review)
+- Learner chose to skip the weekly self-review on 2026-12-09 (study days were irregular, so time questions were hard to answer); learner will raise problems when they appear. This entry is written from session evidence only.
+- Sessions with evidence: 2026-12-02, 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-09. Study time not recorded.
+- Completed: DSA — Pass, Big-O — Pass (Week 2 gate 2026-12-09, 30/30, 50 of 75 min, self-reported, at home).
+- Artifacts: exercises/week2/bigo/, strings/, hashing/, stack/, queue/, search/, gate2/ (7 problems; 2 AI-code reviews).
+- Recurring issues: reporting 'done' before running the check; editing a provided test file instead of the code; space complexity (fixed by Task 5).
+- Coaching changes: LEARNING_RULES.md section 19 (smaller hand-coding plus AI-code review).
+- Gaps vs plan: 7 of 15–20 problems; recursion (optional) not covered.
+- Plan change: Week 3 (Spring Boot foundations, plus basic JUnit) starts at the next session.
+
 ## Current blockers
 
 - None recorded yet.
 
 ## Next single task
 
-Week 2 weekly review using WEEKLY_REVIEW_TEMPLATE.md (planned vs actual time, artifacts, blocker, one adjustment), then start Week 3 (Spring Boot foundations, with basic JUnit added).
+Start Week 3 (Spring Boot foundations): first update ROADMAP_10_WEEKS.md to add basic JUnit (agreed 2026-12-02), then the first Week 3 task in format v2 + section 19.
 
 ## CV evidence bank
 
